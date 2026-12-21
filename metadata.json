@@ -1,0 +1,6 @@
+{
+  "name": "عيادات د. محمد أحمد بهاء الدين | نظام إدارة عيادة النساء والتوليد",
+  "description": "نظام متكامل لإدارة عيادات دكتور محمد أحمد بهاء الدين للنساء والتوليد والعقم والحقن المجهري — المعادي والتجمع الخامس.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
